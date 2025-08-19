@@ -1,0 +1,385 @@
+/* ------------------------
+   Reset básico
+------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0a1931; /* Azul escuro */
+  color: #f1f1f1;      
+  line-height: 1.6;
+}
+
+/* ------------------------
+   Topo Redes Sociais
+------------------------- */
+.socials {
+  background: #071223;
+  color: #f1f1f1;
+  padding: 8px 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+  font-size: 1rem;
+}
+
+.socials a {
+  color: #f1f1f1;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #f9a825;
+}
+
+.socials .numero {
+  font-weight: 500;
+  color: #f9a825;
+}
+
+/* ------------------------
+   Menu de Navegação
+------------------------- */
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #13294b;
+  padding: 15px 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  
+  top: 0;
+  z-index: 100;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.links img {
+  height: 200px;
+}
+
+.links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #f1f1f1;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.links a:hover,
+.links .ativo {
+  color: #f9a825;
+}
+
+/* Botão de orçamento */
+.elementor-button {
+  background: #f9a825;
+  color: #0a1931 !important;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.elementor-button:hover {
+  background: #ffc400;
+}
+
+/* ------------------------
+   Seção Introdução
+------------------------- */
+.introducao {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to right, #0a1931, #13294b);
+  color: #fff;
+}
+
+.introducao h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #f9a825;
+}
+
+.introducao p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+.orcamento-botao {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background: #f9a825;
+  color: #0a1931;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.orcamento-botao:hover {
+  background: #ffc400;
+}
+
+/* ------------------------
+   Sobre Nós
+------------------------- */
+.sobre-nos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  background-color: #0B1E40;
+  color: #FFD166;
+  flex-wrap: wrap;
+}
+
+.sobre-nos .texto {
+  flex: 1 1 400px;
+}
+
+.sobre-nos .texto h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.sobre-nos .texto p {
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+/* Carrossel */
+.carrossel {
+  flex: 1 1 400px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.slides {
+  display: flex;
+  width: calc(310px * 5);
+  animation: slide 30s linear infinite;
+}
+
+.slides img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  margin-right: 10px;
+  border-radius: 10px;
+}
+
+/* Animação */
+@keyframes slide {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-310px); }
+  40% { transform: translateX(-620px); }
+  60% { transform: translateX(-930px); }
+  80% { transform: translateX(-1240px); }
+  100% { transform: translateX(0); }
+}
+
+/* ------------------------
+   Por que escolher
+------------------------- */
+.por-que-escolher {
+  background: #13294b;
+  padding: 70px 20px;
+  text-align: center;
+  color: #f1f1f1;
+}
+
+.por-que-escolher h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #f9a825;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #0a1931;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card i {
+  font-size: 2rem;
+  color: #f9a825;
+  margin-bottom: 15px;
+}
+
+/* ------------------------
+   Nossos Serviços
+------------------------- */
+.nossos-servicos {
+  padding: 80px 20px;
+  text-align: center;
+  background: #0a1931;
+  color: #f1f1f1;
+}
+
+.nossos-servicos h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #f9a825;
+}
+
+.servicos-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.servico-card {
+  background: #13294b;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.servico-card:hover {
+  transform: translateY(-5px);
+}
+
+.servico-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* ------------------------
+   Fale Conosco
+------------------------- */
+.fale-conosco {
+  background: #f9a825;
+  color: #0a1931;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.fale-conosco h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.fale-conosco p {
+  max-width: 600px;
+  margin: auto;
+  margin-bottom: 25px;
+}
+
+.btn-orcamento {
+  display: inline-block;
+  background: #0a1931;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-orcamento:hover {
+  background: #13294b;
+}
+
+/* ------------------------
+   Responsividade
+------------------------- */
+@media (max-width: 900px) {
+  .sobre-nos {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .carrossel {
+    width: 100%;
+  }
+
+  .slides {
+    width: 100%;
+    animation: slideMobile 20s linear infinite;
+  }
+
+  .slides img {
+    width: 90%;
+    height: auto;
+    margin: 0 auto 10px;
+  }
+
+  @keyframes slideMobile {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-100%); }
+    50% { transform: translateX(-200%); }
+    75% { transform: translateX(-300%); }
+    100% { transform: translateX(0); }
+  }
+
+  .links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .introducao h1 {
+    font-size: 1.8rem;
+  }
+
+  .introducao p {
+    font-size: 1rem;
+  }
+}
+.rodape {
+  background: #071223;       /* Mesmo azul do topo de redes sociais */
+  color: #f1f1f1;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 0.9rem;
+  border-top: 2px solid #f9a825; /* Detalhe amarelo */
+}
+
+.rodape p {
+  margin: 0;
+}
+.whatsapp-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366; /* verde WhatsApp */
+  color: #fff;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}

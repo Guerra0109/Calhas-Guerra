@@ -1,0 +1,288 @@
+/* ------------------------
+   Reset
+------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0a1931;
+  color: #f1f1f1;
+  line-height: 1.6;
+}
+
+/* ------------------------
+   Topo Redes Sociais
+------------------------- */
+.socials {
+  background: #071223;
+  color: #f1f1f1;
+  padding: 8px 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+  font-size: 1rem;
+}
+
+.socials a {
+  color: #f1f1f1;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #f9a825;
+}
+
+.socials .numero {
+  font-weight: 500;
+  color: #f9a825;
+}
+
+/* ------------------------
+   Menu de Navegação
+------------------------- */
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #13294b;
+  padding: 15px 40px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  
+  top: 0;
+  z-index: 100;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.links img {
+  height: 200px;
+}
+
+.links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #f1f1f1;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+
+
+.elementor-button {
+  background: #f9a825;
+  color: #0a1931 !important;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.elementor-button:hover {
+  background: #ffc400;
+}
+
+/* ------------------------
+   Galeria de Imagens
+------------------------- */
+.galeria-servicos {
+  padding: 60px 20px;
+  background: #13294b;
+}
+
+.container-galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.imagem-galeria {
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.4);
+}
+
+.imagem-galeria img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.imagem-galeria img:hover {
+  transform: scale(1.1);
+}
+
+/* ------------------------
+   Seção Nossos Serviços
+------------------------- */
+.nossos-servicos {
+  padding: 80px 20px;
+  background: #0a1931;
+}
+
+.nossos-servicos h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  text-align: center;
+  color: #f9a825;
+}
+
+.subtitulo {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 50px;
+  color: #ccc;
+}
+
+.servicos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.servico-bloco {
+  background: #13294b;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.servico-bloco:hover {
+  transform: translateY(-5px);
+}
+
+.servico-bloco h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #f9a825;
+}
+
+.servico-bloco .descricao {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #ffd95e;
+}
+
+.servico-bloco ul {
+  margin-top: 15px;
+  padding-left: 20px;
+  list-style: disc;
+}
+
+.servico-bloco li {
+  margin-bottom: 8px;
+}
+
+.diferenciais {
+  margin-top: 20px;
+  padding-left: 20px;
+  list-style: circle;
+  color: #f1f1f1;
+}
+
+/* ------------------------
+   Call to Action
+------------------------- */
+.cta-servicos {
+  margin-top: 60px;
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9a825;
+  color: #0a1931;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.4);
+}
+
+.cta-servicos h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.cta-servicos p {
+  max-width: 700px;
+  margin: auto;
+  margin-bottom: 25px;
+}
+
+.btn-cta {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #0a1931;
+  color: #fff;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.btn-cta:hover {
+  background: #13294b;
+}
+
+/* ------------------------
+   Responsividade
+------------------------- */
+@media (max-width: 768px) {
+  .links {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .servicos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container-galeria {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .container-galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .servico-bloco {
+    padding: 20px;
+  }
+}
+.rodape {
+  background: #071223;       /* Mesmo azul do topo de redes sociais */
+  color: #f1f1f1;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 0.9rem;
+  border-top: 2px solid #f9a825; /* Detalhe amarelo */
+}
+
+.rodape p {
+  margin: 0;
+}
+.whatsapp-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366; /* verde WhatsApp */
+  color: #fff;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
